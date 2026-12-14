@@ -50,7 +50,7 @@
   </a>
 </div>
 
-Hi, I'm Lawrence a Full-Stack Developer based in Abu Dhabi, building web apps with Angular and ASP.NET Core. Currently working remotely, with a background in Application Support and incident analysis. Always tinkering with something homelab, self-hostin.
+Hi, I'm Lawrence a Full-Stack Developer based in Abu Dhabi, building web apps with Angular and ASP.NET Core. Currently working remotely, with a background in Application Support and incident analysis.
 
 <!--### GitHub Analytics
 <div align="center">
